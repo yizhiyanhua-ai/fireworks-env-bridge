@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" fill="none">
+  <rect width="960" height="430" rx="16" fill="#0F172A"/>
+  <rect x="20" y="20" width="920" height="390" rx="12" stroke="#1E293B" stroke-width="1.5" fill="#0F172A"/>
+
+  <!-- Header -->
+  <text x="44" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">Fireworks Env Bridge (feb) — Eliminate Local ↔ Remote Gaps &amp; Repeated Auth Fatigue</text>
+  <rect x="44" y="68" width="64" height="3" rx="1.5" fill="#FF5226"/>
+  <rect x="114" y="68" width="24" height="3" rx="1.5" fill="#FF9500"/>
+
+  <!-- Left Pillar: Local Environment -->
+  <rect x="44" y="96" width="224" height="290" rx="10" fill="#1E293B" stroke="#334155"/>
+  <rect x="60" y="112" width="122" height="22" rx="11" fill="#1D4ED8"/>
+  <text x="121" y="127" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#DBEAFE">LOCAL WORKSPACE</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#CBD5E1">
+    <text x="60" y="160">• Isolated Worktree (fbk)</text>
+    <text x="60" y="186">• feb clean-run (no PG leak)</text>
+    <text x="60" y="212">• env.contract.json</text>
+    <text x="60" y="238">• Direnv / SOPS / op:// refs</text>
+    <text x="60" y="264">• GOWORK=off &amp; Testcontainers</text>
+    <text x="60" y="302" fill="#94A3B8">Before: new agent forgets</text>
+    <text x="60" y="322" fill="#94A3B8">certs, env switches, &amp; asks</text>
+    <text x="60" y="342" fill="#94A3B8">for auth 5+ times per task.</text>
+  </g>
+
+  <!-- Center Bridge Core: FEB Engine -->
+  <rect x="304" y="96" width="352" height="290" rx="10" fill="#162032" stroke="#FF5226" stroke-opacity="0.7" stroke-width="1.5"/>
+  <rect x="320" y="112" width="154" height="22" rx="11" fill="#FF5226"/>
+  <text x="397" y="127" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">FEB BRIDGE ENGINE</text>
+  <text x="486" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#FF9500">Zero Plaintext Secrets</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
+    <rect x="320" y="148" width="320" height="42" rx="6" fill="#1E293B" stroke="#FF9500" stroke-opacity="0.5"/>
+    <text x="334" y="166" fill="#FED7AA" font-weight="700">1. Scoped JIT Lease + Hash Chain</text>
+    <text x="334" y="182" fill="#CBD5E1">Approve once (TTL 4h) · shared across agents</text>
+
+    <rect x="320" y="198" width="320" height="42" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <text x="334" y="216" fill="#BAE6FD" font-weight="700">2. Env Ledger &amp; Recipe Memory</text>
+    <text x="334" y="232" fill="#CBD5E1">Cluster pins · CA SHA-256 · Boot recipes</text>
+
+    <rect x="320" y="248" width="320" height="42" rx="6" fill="#1E293B" stroke="#34D399" stroke-opacity="0.5"/>
+    <text x="334" y="266" fill="#A7F3D0" font-weight="700">3. Parity &amp; Pre-Flight Gate</text>
+    <text x="334" y="282" fill="#CBD5E1">0600 checks · double-b64 · migration drift</text>
+
+    <rect x="320" y="298" width="320" height="42" rx="6" fill="#1E293B" stroke="#FB7185" stroke-opacity="0.6"/>
+    <text x="334" y="316" fill="#FECDD3" font-weight="700">4. Fail-Closed PreToolUse Guard</text>
+    <text x="334" y="332" fill="#CBD5E1">Block bare kubectl · TLS bypass · prod write</text>
+  </g>
+  <text x="480" y="368" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#FF9500">feb hydrate → Safe Cluster &amp; Env Wrapper</text>
+
+  <!-- Right Pillar: Remote Environments -->
+  <rect x="692" y="96" width="224" height="290" rx="10" fill="#1E293B" stroke="#334155"/>
+  <rect x="708" y="112" width="136" height="22" rx="11" fill="#047857"/>
+  <text x="776" y="127" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#D1FAE5">REMOTE INFRA / K8S</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#CBD5E1">
+    <text x="708" y="160">• Dev / Staging / Prod K8s</text>
+    <text x="708" y="186">• Pinned Cluster UID &amp; NS</text>
+    <text x="708" y="212">• Image Digest ↔ Commit</text>
+    <text x="708" y="238">• Postgres Migration Head</text>
+    <text x="708" y="264">• Broker / Vault / Env-MCP</text>
+    <text x="708" y="302" fill="#34D399">After: instant preflight,</text>
+    <text x="708" y="322" fill="#34D399">zero wrong-cluster hits,</text>
+    <text x="708" y="342" fill="#34D399">zero lost ops tribal lore.</text>
+  </g>
+
+  <!-- Arrows -->
+  <path d="M 272 241 L 298 241" stroke="#FF5226" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="295,235 304,241 295,247" fill="#FF5226"/>
+  <path d="M 660 241 L 686 241" stroke="#FF9500" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="683,235 692,241 683,247" fill="#FF9500"/>
+</svg>

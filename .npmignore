@@ -1,0 +1,10 @@
+.github/
+.git/
+__pycache__/
+**/__pycache__/
+**/*.py[cod]
+*.py[cod]
+.DS_Store
+.pytest_cache/
+skills/
+tools/

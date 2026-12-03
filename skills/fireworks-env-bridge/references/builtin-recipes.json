@@ -1,0 +1,74 @@
+[
+  {
+    "id": "BR-01-ISOLATED-CLEAN-TESTS",
+    "title": "隔离运行本地单测（剥离意外继承的远程 PG/Kube Env）",
+    "env": "local",
+    "tags": ["local", "isolation", "pg", "go", "gowork"],
+    "required_vars": [],
+    "command": "feb clean-run -- go test -count=1 ./...",
+    "notes": "ExecutionMode=local 与 DependencyEnv 分离：普通单测必须剥离 PG*/DATABASE_URL/KUBECONFIG 防止误写共享 dev 库，并固定 GOWORK=off。"
+  },
+  {
+    "id": "BR-02-SECRET-DOUBLE-BASE64",
+    "title": "K8s Secret 编码层数错位自检 (raw vs base64 vs double_base64)",
+    "env": "*",
+    "tags": ["k8s", "secret", "base64", "invalid_client", "auth"],
+    "required_vars": [],
+    "command": "feb parity --repo . --env dev",
+    "notes": "K8s Secret.data 本身会做一层 base64 解码；若服务启动代码里还会再执行 base64.DecodeString，则 data 字段必须按 base64(base64(S)) 写入，否则会静默 invalid_client 或拒绝启动。"
+  },
+  {
+    "id": "BR-03-CR-PULL-SECRET-TTL",
+    "title": "临时镜像拉取密钥过期：刷新 Secret 后必须重建旧 Pod",
+    "env": "dev",
+    "tags": ["k8s", "imagepullbackoff", "401", "cr", "oci"],
+    "required_vars": [],
+    "command": "kubectl -n <ns> delete pod <stuck-pod>  # 先用 Accept: application/vnd.oci.image.manifest.v1+json 验 manifest 200",
+    "notes": "1) kubelet 不会因为更新 ImagePullSecret 而重取凭证，旧 Pod 会一直带过期凭据重试 401；刷新后删旧 Pod 让 RS 重建。2) 查 OCI 镜像 manifest 必须带 Accept: application/vnd.oci.image.manifest.v1+json，避免误报 MANIFEST_UNKNOWN。3) 发布镜像需 tag+digest 双钉防 GC 回收。"
+  },
+  {
+    "id": "BR-04-K8S-MERGE-PATCH-SNAPSHOT",
+    "title": "K8s PATCH 前必做 GET 快照，防 JSON Merge Patch 整数组覆盖",
+    "env": "*",
+    "tags": ["k8s", "patch", "deployment", "guardrail"],
+    "required_vars": [],
+    "command": "kubectl -n <ns> get deploy <name> -o json > /tmp/deploy-snapshot.json",
+    "notes": "JSON Merge Patch 对 containers/env 等数组是整体替换而非按元素合并；修补数组前必须先取完整 GET 快照备份并传入全量数组。"
+  },
+  {
+    "id": "BR-05-INTERNAL-DNS-3-PATHS",
+    "title": "集群内部私有域名 (*.internal) 解析失败三路径排查",
+    "env": "dev",
+    "tags": ["dns", "network", "hostaliases", "resolve", "tls"],
+    "required_vars": [],
+    "command": "kubectl -n <ns> exec <pod> -- getent hosts <internal-host>",
+    "notes": "不要把私有域解析失败误判为服务宕机：Pod 内靠运行时动态注入当前 Service ClusterIP 到 hostAliases，集群外探针显式传 curl --resolve host:port:ip --cacert <pinned-ca.crt>，且绝对不要用 -k/insecure 绕过 TLS。"
+  },
+  {
+    "id": "BR-06-PG16-ROLE-OWNERSHIP",
+    "title": "PG16+ 非超户 CREATE ROLE 成员自动归属与只读读回门禁",
+    "env": "dev",
+    "tags": ["postgres", "pg16", "role", "grantor", "migration"],
+    "required_vars": [],
+    "command": "feb parity --repo . --env dev && psql -c 'SELECT roleid::regrole, member::regrole, grantor::regrole FROM pg_auth_members;'",
+    "notes": "PG16+ 中非真超户 CREATE ROLE 会自动插入 grantor=postgres 创建者行且不可自收；REVOKE 与 GRANT 必须同批授权，迁移完成不等于业务 Ready，必须加运行态角色矩阵读回断言。"
+  },
+  {
+    "id": "BR-07-PINNED-CA-AND-KUBECONFIG",
+    "title": "物理身份钉扎：0600 权限 + 非软链 + Cluster Server URL + CA SHA-256",
+    "env": "*",
+    "tags": ["kubeconfig", "ca", "tls", "kubectx", "preflight"],
+    "required_vars": [],
+    "command": "feb preflight --repo . --env dev",
+    "notes": "名字会欺骗人（kubectx 误贴 prod 惨案）；每次切入远程操作前运行 feb preflight 与 feb hydrate，强验证 0600 权限、Server URL 与 CA 指纹。"
+  },
+  {
+    "id": "BR-08-ZERO-PLAINTEXT-DIRENV",
+    "title": "使用 direnv + 1Password(op)/SOPS 实现进目录无明文自动注入",
+    "env": "local",
+    "tags": ["direnv", "sops", "1password", "devbox", "onboarding"],
+    "required_vars": [],
+    "command": "direnv allow && op run --env-file=.env.tpl -- make dev",
+    "notes": "禁止把真实密码和 DSN 明文落盘在 .env；提交带 op:// 或 SOPS 引用的契约模板，进入目录时按需运行期注入内存。"
+  }
+]

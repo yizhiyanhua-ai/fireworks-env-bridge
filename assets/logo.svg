@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Swiss Kinetic Bridge & Gatekeeper mark for fireworks-env-bridge (feb) -->
+  <!-- Split slate pylons representing Local (left) and Remote (right) environments -->
+  <g fill="#273244">
+    <path d="M 107.00 128.00 H 107.00 A 19.00 19.00 0 0 1 126.00 147.00 V 199.00 A 19.00 19.00 0 0 1 107.00 218.00 H 107.00 A 19.00 19.00 0 0 1 88.00 199.00 V 147.00 A 19.00 19.00 0 0 1 107.00 128.00 Z" />
+    <path d="M 107.00 294.00 H 107.00 A 19.00 19.00 0 0 1 126.00 313.00 V 365.00 A 19.00 19.00 0 0 1 107.00 384.00 H 107.00 A 19.00 19.00 0 0 1 88.00 365.00 V 313.00 A 19.00 19.00 0 0 1 107.00 294.00 Z" />
+    <path d="M 405.00 128.00 H 405.00 A 19.00 19.00 0 0 1 424.00 147.00 V 199.00 A 19.00 19.00 0 0 1 405.00 218.00 H 405.00 A 19.00 19.00 0 0 1 386.00 199.00 V 147.00 A 19.00 19.00 0 0 1 405.00 128.00 Z" />
+    <path d="M 405.00 294.00 H 405.00 A 19.00 19.00 0 0 1 424.00 313.00 V 365.00 A 19.00 19.00 0 0 1 405.00 384.00 H 405.00 A 19.00 19.00 0 0 1 386.00 365.00 V 313.00 A 19.00 19.00 0 0 1 405.00 294.00 Z" />
+  </g>
+
+  <!-- Bidirectional sync & parity arcs spanning the gap with clean negative-space breathing room -->
+  <path d="M 147.74 151.45 A 150.50 150.50 0 0 1 364.26 151.45 A 14.50 14.50 0 0 1 343.40 171.60 A 121.50 121.50 0 0 0 168.60 171.60 A 14.50 14.50 0 0 1 147.74 151.45 Z" fill="#FF5226" />
+  <path d="M 364.26 360.55 A 150.50 150.50 0 0 1 147.74 360.55 A 14.50 14.50 0 0 1 168.60 340.40 A 121.50 121.50 0 0 0 343.40 340.40 A 14.50 14.50 0 0 1 364.26 360.55 Z" fill="#FF9500" />
+
+  <!-- High-speed zero-friction bridge rails notched cleanly around the central keystone -->
+  <g fill="#FF5226">
+    <path d="M 82 240 L 210 240 L 194 256 L 210 272 L 82 272 A 16 16 0 0 1 82 240 Z" />
+    <path d="M 430 240 L 302 240 L 318 256 L 302 272 L 430 272 A 16 16 0 0 0 430 240 Z" />
+  </g>
+
+  <!-- Central Scoped Auth Lease & Env Contract Keystone locking the bridge -->
+  <path d="M 256 218 L 294 256 L 256 294 L 218 256 Z" fill="#FF9500" />
+</svg>

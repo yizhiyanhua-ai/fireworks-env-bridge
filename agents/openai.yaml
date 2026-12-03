@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fireworks Env Bridge"
+  short_description: "Eliminate local-vs-remote gaps, repeated authorization fatigue, and lost infra metadata across AI harnesses"
+  default_prompt: "Use $fireworks-env-bridge to run preflight checks, enforce env contracts, reuse scoped auth leases without repeated prompts, hydrate safe cluster wrappers, and persist verified environment recipes."

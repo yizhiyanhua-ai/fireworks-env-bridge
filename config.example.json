@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "state_dir": "~/.cache/fireworks-env-bridge",
+  "default_lease_ttl": "4h",
+  "protected_environments": ["prod", "production", "prd"],
+  "cert_expiry_warn_days": 14,
+  "strip_prefixes_in_clean_run": ["PG", "KUBECONFIG", "DATABASE_URL", "REDIS_URL"]
+}

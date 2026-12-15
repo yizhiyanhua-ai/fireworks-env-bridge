@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "mode": "architecture",
+  "template_type": "architecture",
+  "style": 2,
+  "quality_profile": "showcase",
+  "text_policy": "strict",
+  "width": 1200,
+  "height": 720,
+  "title": "Fireworks Env Bridge (feb) — Local-to-Remote Parity & JIT Leases",
+  "subtitle": "Eliminate config gaps, repeated auth fatigue, and cluster amnesia with zero plaintext secrets",
+  "containers": [
+    { "id": "local", "x": 36, "y": 104, "width": 320, "height": 540, "label": "Local Agent Workspace" },
+    { "id": "bridge", "x": 420, "y": 104, "width": 360, "height": 540, "label": "FEB Bridge Engine (Zero Plaintext)" },
+    { "id": "remote", "x": 844, "y": 104, "width": 320, "height": 540, "label": "Pinned Remote Infrastructure" }
+  ],
+  "nodes": [
+    {
+      "id": "l1", "kind": "rect", "x": 56, "y": 156, "width": 280, "height": 80,
+      "type_label": "MULTI-AGENT · SHARED", "label": "Parallel Coding Agents",
+      "sublabel": "Claude, Codex, AGY, Orca reuse",
+      "fill": "#0f172a", "stroke": "#38bdf8", "flat": true
+    },
+    {
+      "id": "l2", "kind": "rect", "x": 56, "y": 276, "width": 280, "height": 80,
+      "type_label": "ENV CONTRACT", "label": "env.contract.json",
+      "sublabel": "Pins required keys & b64 depth",
+      "fill": "#0f172a", "stroke": "#a78bfa", "flat": true
+    },
+    {
+      "id": "l3", "kind": "rect", "x": 56, "y": 396, "width": 280, "height": 80,
+      "type_label": "SAFE HYDRATION", "label": "feb hydrate Wrapper",
+      "sublabel": "Cluster pin + forced -n kc()",
+      "fill": "#0f172a", "stroke": "#ff9500", "flat": true
+    },
+    {
+      "id": "l4", "kind": "rect", "x": 56, "y": 516, "width": 280, "height": 80,
+      "type_label": "CLEAN SANDBOX", "label": "feb clean-run Tests",
+      "sublabel": "Strips PG* & sets GOWORK=off",
+      "fill": "#0f172a", "stroke": "#22c55e", "flat": true
+    },
+    {
+      "id": "c1", "kind": "rect", "x": 440, "y": 156, "width": 320, "height": 80,
+      "type_label": "AUTH · JIT LEASE", "label": "Scoped TTL Lease Broker",
+      "sublabel": "Approve once; SHA-256 chain log",
+      "fill": "#451a03", "stroke": "#ff9500", "flat": true
+    },
+    {
+      "id": "c2", "kind": "rect", "x": 440, "y": 276, "width": 320, "height": 80,
+      "type_label": "PARITY · PRE-FLIGHT", "label": "1s Drift & Encoding Gate",
+      "sublabel": "0600 perms, double-b64, migration",
+      "fill": "#082f49", "stroke": "#38bdf8", "flat": true
+    },
+    {
+      "id": "c3", "kind": "cylinder", "x": 440, "y": 396, "width": 320, "height": 80,
+      "type_label": "LEDGER · MEMORY", "label": "Env Ledger & Recipes",
+      "sublabel": "Pins URL, CA SHA-256, boot steps",
+      "fill": "#1e1b4b", "stroke": "#818cf8", "flat": true
+    },
+    {
+      "id": "c4", "kind": "hexagon", "x": 440, "y": 516, "width": 320, "height": 80,
+      "type_label": "GUARD · FAIL-CLOSED", "label": "PreToolUse Blocker",
+      "sublabel": "Blocks bare kubectl & prod write",
+      "fill": "#450a0a", "stroke": "#ef4444", "flat": true
+    },
+    {
+      "id": "r1", "kind": "rect", "x": 864, "y": 156, "width": 280, "height": 80,
+      "type_label": "CLUSTER · PINNED", "label": "DEV / STAGING / PROD",
+      "sublabel": "Locked server URL & cluster UID",
+      "fill": "#052e16", "stroke": "#22c55e", "flat": true
+    },
+    {
+      "id": "r2", "kind": "rect", "x": 864, "y": 276, "width": 280, "height": 80,
+      "type_label": "TLS · ENCODING", "label": "CA Pin & Secret Depth",
+      "sublabel": "Detects expiry & double-b64",
+      "fill": "#0f172a", "stroke": "#38bdf8", "flat": true
+    },
+    {
+      "id": "r3", "kind": "cylinder", "x": 864, "y": 396, "width": 280, "height": 80,
+      "type_label": "SCHEMA · LINEAGE", "label": "Migration & Image Head",
+      "sublabel": "Verifies DB head vs live SHA",
+      "fill": "#0f172a", "stroke": "#a78bfa", "flat": true
+    },
+    {
+      "id": "r4", "kind": "rect", "x": 864, "y": 516, "width": 280, "height": 80,
+      "type_label": "AUDIT · READ-ONLY", "label": "Zero Plaintext Audit",
+      "sublabel": "Only SOPS/op:// refs & receipts",
+      "fill": "#0f172a", "stroke": "#ff5226", "flat": true
+    }
+  ],
+  "arrows": [
+    { "id": "a1", "source": "l1", "target": "c1", "source_port": "right", "target_port": "left", "flow": "control" },
+    { "id": "a2", "source": "l2", "target": "c2", "source_port": "right", "target_port": "left", "flow": "read" },
+    { "id": "a3", "source": "l3", "target": "c3", "source_port": "right", "target_port": "left", "flow": "read" },
+    { "id": "a4", "source": "l4", "target": "c4", "source_port": "right", "target_port": "left", "flow": "feedback" },
+    { "id": "a5", "source": "c1", "target": "c2", "source_port": "bottom", "target_port": "top", "flow": "control" },
+    { "id": "a6", "source": "c2", "target": "c3", "source_port": "bottom", "target_port": "top", "flow": "read" },
+    { "id": "a7", "source": "c1", "target": "r1", "source_port": "right", "target_port": "left", "flow": "control" },
+    { "id": "a8", "source": "c2", "target": "r2", "source_port": "right", "target_port": "left", "flow": "read" },
+    { "id": "a9", "source": "c3", "target": "r3", "source_port": "right", "target_port": "left", "flow": "async" },
+    { "id": "a10", "source": "c4", "target": "r4", "source_port": "right", "target_port": "left", "flow": "write" }
+  ],
+  "footer": "Zero third-party deps · Stores zero plaintext secrets · Fail-Closed cluster & migration verification",
+  "footer_x": 40,
+  "footer_y": 684
+}

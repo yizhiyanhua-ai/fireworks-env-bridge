@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "mode": "architecture",
+  "template_type": "architecture",
+  "style": 2,
+  "quality_profile": "showcase",
+  "text_policy": "strict",
+  "width": 1200,
+  "height": 720,
+  "title": "Fireworks Env Bridge (feb) — 本地↔远程对齐与定时租约架构",
+  "subtitle": "零明文密钥消除环境 Gap、告别反复授权疲劳，永久沉淀集群元数据与排坑配方",
+  "containers": [
+    { "id": "local", "x": 36, "y": 104, "width": 320, "height": 540, "label": "本地多 Agent 工作区" },
+    { "id": "bridge", "x": 420, "y": 104, "width": 360, "height": 540, "label": "FEB 桥接引擎（零明文密钥）" },
+    { "id": "remote", "x": 844, "y": 104, "width": 320, "height": 540, "label": "物理钉扎的远程基础设施" }
+  ],
+  "nodes": [
+    {
+      "id": "l1", "kind": "rect", "x": 56, "y": 156, "width": 280, "height": 80,
+      "type_label": "多端复用 · 并行", "label": "多路 AI 编程 Agent",
+      "sublabel": "Claude/Codex/AGY/Orca 共享租约",
+      "fill": "#0f172a", "stroke": "#38bdf8", "flat": true
+    },
+    {
+      "id": "l2", "kind": "rect", "x": 56, "y": 276, "width": 280, "height": 80,
+      "type_label": "环境声明契约", "label": "env.contract.json",
+      "sublabel": "声明必选变量与 base64 层级",
+      "fill": "#0f172a", "stroke": "#a78bfa", "flat": true
+    },
+    {
+      "id": "l3", "kind": "rect", "x": 56, "y": 396, "width": 280, "height": 80,
+      "type_label": "安全环境装填", "label": "feb hydrate 封装壳",
+      "sublabel": "强钉扎集群 + 强制 -n kc()",
+      "fill": "#0f172a", "stroke": "#ff9500", "flat": true
+    },
+    {
+      "id": "l4", "kind": "rect", "x": 56, "y": 516, "width": 280, "height": 80,
+      "type_label": "隔离测试沙箱", "label": "feb clean-run 执行",
+      "sublabel": "剥离 PG*/KUBECONFIG，设 GOWORK",
+      "fill": "#0f172a", "stroke": "#22c55e", "flat": true
+    },
+    {
+      "id": "c1", "kind": "rect", "x": 440, "y": 156, "width": 320, "height": 80,
+      "type_label": "授权中枢 · 定时限域", "label": "Scoped JIT Lease 租约",
+      "sublabel": "单次授权多 Agent 复用 + 哈希链",
+      "fill": "#451a03", "stroke": "#ff9500", "flat": true
+    },
+    {
+      "id": "c2", "kind": "rect", "x": 440, "y": 276, "width": 320, "height": 80,
+      "type_label": "漂移门禁 · 1 秒预检", "label": "Parity & Pre-Flight",
+      "sublabel": "0600 权限 / 双层 b64 / 迁移偏置",
+      "fill": "#082f49", "stroke": "#38bdf8", "flat": true
+    },
+    {
+      "id": "c3", "kind": "cylinder", "x": 440, "y": 396, "width": 320, "height": 80,
+      "type_label": "活账本 · 配方记忆", "label": "Env Ledger 与配方库",
+      "sublabel": "固化 Cluster UID / CA / 排坑招法",
+      "fill": "#1e1b4b", "stroke": "#818cf8", "flat": true
+    },
+    {
+      "id": "c4", "kind": "hexagon", "x": 440, "y": 516, "width": 320, "height": 80,
+      "type_label": "防呆护栏 · 故障关闭", "label": "Fail-Closed Guard",
+      "sublabel": "拦截裸 kubectl、跳 TLS 与误写",
+      "fill": "#450a0a", "stroke": "#ef4444", "flat": true
+    },
+    {
+      "id": "r1", "kind": "rect", "x": 864, "y": 156, "width": 280, "height": 80,
+      "type_label": "目标集群 · 物理钉扎", "label": "DEV / STAGING / PROD",
+      "sublabel": "强制核验 API URL 与集群 UID",
+      "fill": "#052e16", "stroke": "#22c55e", "flat": true
+    },
+    {
+      "id": "r2", "kind": "rect", "x": 864, "y": 276, "width": 280, "height": 80,
+      "type_label": "证书指纹与编码核验", "label": "CA SHA-256 & b64",
+      "sublabel": "防证书过期与双层 base64 错位",
+      "fill": "#0f172a", "stroke": "#38bdf8", "flat": true
+    },
+    {
+      "id": "r3", "kind": "cylinder", "x": 864, "y": 396, "width": 280, "height": 80,
+      "type_label": "迁移游标与镜像谱系", "label": "DB Head & 镜像 SHA",
+      "sublabel": "对账数据库迁移与线上代码提交",
+      "fill": "#0f172a", "stroke": "#a78bfa", "flat": true
+    },
+    {
+      "id": "r4", "kind": "rect", "x": 864, "y": 516, "width": 280, "height": 80,
+      "type_label": "审计收据 · 零明文", "label": "只追加哈希链存证",
+      "sublabel": "仅存 SOPS/op:// 引用 0 存明文",
+      "fill": "#0f172a", "stroke": "#ff5226", "flat": true
+    }
+  ],
+  "arrows": [
+    { "id": "a1", "source": "l1", "target": "c1", "source_port": "right", "target_port": "left", "flow": "control" },
+    { "id": "a2", "source": "l2", "target": "c2", "source_port": "right", "target_port": "left", "flow": "read" },
+    { "id": "a3", "source": "l3", "target": "c3", "source_port": "right", "target_port": "left", "flow": "read" },
+    { "id": "a4", "source": "l4", "target": "c4", "source_port": "right", "target_port": "left", "flow": "feedback" },
+    { "id": "a5", "source": "c1", "target": "c2", "source_port": "bottom", "target_port": "top", "flow": "control" },
+    { "id": "a6", "source": "c2", "target": "c3", "source_port": "bottom", "target_port": "top", "flow": "read" },
+    { "id": "a7", "source": "c1", "target": "r1", "source_port": "right", "target_port": "left", "flow": "control" },
+    { "id": "a8", "source": "c2", "target": "r2", "source_port": "right", "target_port": "left", "flow": "read" },
+    { "id": "a9", "source": "c3", "target": "r3", "source_port": "right", "target_port": "left", "flow": "async" },
+    { "id": "a10", "source": "c4", "target": "r4", "source_port": "right", "target_port": "left", "flow": "write" }
+  ],
+  "footer": "纯 Python 3.9+ 标准库 · 零明文密钥落盘 · Fail-Closed 集群与迁移校验",
+  "footer_x": 40,
+  "footer_y": 684
+}

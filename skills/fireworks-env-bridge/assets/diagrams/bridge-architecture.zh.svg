@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" data-generator="fireworks-tech-graph" data-schema-version="1" data-text-metrics="heuristic-v1" data-style-id="2" data-visual-theme="Dark Terminal" data-diagram-type="architecture" data-motion-scene="" data-semantic-profile="generic" data-semantic-valid="true" data-quality-profile="showcase" data-max-bends-per-edge="2" data-max-total-bends="8" data-max-route-stretch="1.35" data-max-bridged-crossings="0" data-min-node-gap="40.0" data-min-container-gutter="20.0" data-min-label-clearance="4.0" data-min-segment-length="16.0">
+  <defs>
+    <marker id="arrowA" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#a855f7"/>
+    </marker>
+    <marker id="arrowB" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#22c55e"/>
+    </marker>
+    <marker id="arrowC" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowE" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#fb7185"/>
+    </marker>
+    <marker id="arrowF" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowG" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#f97316"/>
+    </marker>
+    <marker id="arrowH" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#94a3b8"/>
+    </marker>
+    <linearGradient id="terminalGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0f1a"/>
+      <stop offset="100%" stop-color="#1a1a2e"/>
+    </linearGradient>
+    <filter id="glowBlue" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#3b82f6" flood-opacity="0.65"/>
+    </filter>
+    <filter id="glowPurple" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#a855f7" flood-opacity="0.72"/>
+    </filter>
+    <filter id="glowGreen" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#22c55e" flood-opacity="0.62"/>
+    </filter>
+    <filter id="glowOrange" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#f97316" flood-opacity="0.62"/>
+    </filter>
+    <style>
+    text { font-family: 'SF Mono', 'Fira Code', Menlo, 'Noto Sans CJK SC', 'Microsoft YaHei', 'SimHei', monospace; }
+    .title { font-size: 30px; font-weight: 700; fill: #e2e8f0; }
+    .subtitle { font-size: 14px; font-weight: 500; fill: #94a3b8; }
+    .section { font-size: 13px; font-weight: 700; fill: #38bdf8; letter-spacing: 1.4px; }
+    .section-sub { font-size: 12px; font-weight: 500; fill: #94a3b8; }
+    .node-title { font-weight: 700; fill: #e2e8f0; }
+    .node-sub { font-weight: 500; fill: #94a3b8; }
+    .node-type { font-size: 12px; font-weight: 700; fill: #94a3b8; letter-spacing: 0.08em; }
+    .arrow-label { font-size: 12px; font-weight: 600; fill: #cbd5e1; }
+    .legend { font-size: 12px; font-weight: 500; fill: #94a3b8; }
+    .footnote { font-size: 12px; font-weight: 500; fill: #94a3b8; }
+    .metric-label { font-size: 8.5px; font-weight: 700; fill: #94a3b8; text-transform: uppercase; }
+    .metric-value { font-size: 9.5px; font-weight: 700; fill: #e2e8f0; }
+    </style>
+  </defs>
+  <rect data-graph-role="background" width="1200.0" height="720.0" fill="url(#terminalGradient)"/>
+  <text x="600.0" y="56" text-anchor="middle" class="title">Fireworks Env Bridge (feb) — 本地↔远程对齐与定时租约架构</text>
+  <text x="600.0" y="82" text-anchor="middle" class="subtitle">零明文密钥消除环境 Gap、告别反复授权疲劳，永久沉淀集群元数据与排坑配方</text>
+  <g id="local" data-graph-role="container" data-container-id="local" data-semantic-role="boundary" data-graph-bounds="36,104,356,644">
+  <rect data-graph-role="container" x="36.0" y="104.0" width="320.0" height="540.0" rx="16.0" fill="rgba(15,23,42,0.28)" stroke="#334155" stroke-width="1.4" stroke-dasharray="7 6"/>
+  <text x="54.0" y="128.0" class="section">本地多 AGENT 工作区</text>
+    <rect id="local-header" data-graph-role="reserved" data-reserved-kind="container-header" x="44" y="110" width="155.06" height="30" fill="none" stroke="none"/>
+  </g>
+  <g id="bridge" data-graph-role="container" data-container-id="bridge" data-semantic-role="boundary" data-graph-bounds="420,104,780,644">
+  <rect data-graph-role="container" x="420.0" y="104.0" width="360.0" height="540.0" rx="16.0" fill="rgba(15,23,42,0.28)" stroke="#334155" stroke-width="1.4" stroke-dasharray="7 6"/>
+  <text x="438.0" y="128.0" class="section">FEB 桥接引擎（零明文密钥）</text>
+    <rect id="bridge-header" data-graph-role="reserved" data-reserved-kind="container-header" x="428" y="110" width="200.3" height="30" fill="none" stroke="none"/>
+  </g>
+  <g id="remote" data-graph-role="container" data-container-id="remote" data-semantic-role="boundary" data-graph-bounds="844,104,1164,644">
+  <rect data-graph-role="container" x="844.0" y="104.0" width="320.0" height="540.0" rx="16.0" fill="rgba(15,23,42,0.28)" stroke="#334155" stroke-width="1.4" stroke-dasharray="7 6"/>
+  <text x="862.0" y="128.0" class="section">物理钉扎的远程基础设施</text>
+    <rect id="remote-header" data-graph-role="reserved" data-reserved-kind="container-header" x="852" y="110" width="173" height="30" fill="none" stroke="none"/>
+  </g>
+  <path id="a1" data-graph-role="edge" data-edge-id="a1" data-source="l1" data-target="c1" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 336,196 L 440,196" fill="none" stroke="#a855f7" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a2" data-graph-role="edge" data-edge-id="a2" data-source="l2" data-target="c2" data-edge-kind="flow" data-topic-id="" data-flow="read" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 336,316 L 440,316" fill="none" stroke="#38bdf8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowC)"/>
+  <path id="a3" data-graph-role="edge" data-edge-id="a3" data-source="l3" data-target="c3" data-edge-kind="flow" data-topic-id="" data-flow="read" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 336,436 L 440,436" fill="none" stroke="#38bdf8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowC)"/>
+  <path id="a4" data-graph-role="edge" data-edge-id="a4" data-source="l4" data-target="c4" data-edge-kind="flow" data-topic-id="" data-flow="feedback" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 336,556 L 440,556" fill="none" stroke="#f97316" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowG)"/>
+  <path id="a5" data-graph-role="edge" data-edge-id="a5" data-source="c1" data-target="c2" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 600,236 L 600,276" fill="none" stroke="#a855f7" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a6" data-graph-role="edge" data-edge-id="a6" data-source="c2" data-target="c3" data-edge-kind="flow" data-topic-id="" data-flow="read" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 600,356 L 600,396" fill="none" stroke="#38bdf8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowC)"/>
+  <path id="a7" data-graph-role="edge" data-edge-id="a7" data-source="c1" data-target="r1" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 760,196 L 864,196" fill="none" stroke="#a855f7" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a8" data-graph-role="edge" data-edge-id="a8" data-source="c2" data-target="r2" data-edge-kind="flow" data-topic-id="" data-flow="read" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 760,316 L 864,316" fill="none" stroke="#38bdf8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowC)"/>
+  <path id="a9" data-graph-role="edge" data-edge-id="a9" data-source="c3" data-target="r3" data-edge-kind="flow" data-topic-id="" data-flow="async" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 760,436 L 864,436" fill="none" stroke="#f59e0b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowF)"/>
+  <path id="a10" data-graph-role="edge" data-edge-id="a10" data-source="c4" data-target="r4" data-edge-kind="flow" data-topic-id="" data-flow="write" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 760,556 L 864,556" fill="none" stroke="#22c55e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowB)"/>
+  <g id="node-l1" data-graph-role="node" data-node-id="l1" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="56,156,336,236">
+  <rect x="56.0" y="156.0" width="280.0" height="80.0" rx="10.0" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
+  <text x="196.0" y="174.0" text-anchor="middle" class="node-type">多端复用 · 并行</text>
+  <text data-text-role="title" data-full-text="多路 AI 编程 Agent" data-text-max-width="256.0" x="196.0" y="202.0" text-anchor="middle" class="node-title" font-size="18">多路 AI 编程 Agent</text>
+  <text data-text-role="subtitle" data-full-text="Claude/Codex/AGY/Orca 共享租约" data-text-max-width="256.0" x="196.0" y="224.0" text-anchor="middle" class="node-sub" font-size="12">Claude/Codex/AGY/Orca 共享租约</text>
+  </g>
+  <g id="node-l2" data-graph-role="node" data-node-id="l2" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="56,276,336,356">
+  <rect x="56.0" y="276.0" width="280.0" height="80.0" rx="10.0" fill="#0f172a" stroke="#a78bfa" stroke-width="1.8"/>
+  <text x="196.0" y="294.0" text-anchor="middle" class="node-type">环境声明契约</text>
+  <text data-text-role="title" data-full-text="env.contract.json" data-text-max-width="256.0" x="196.0" y="322.0" text-anchor="middle" class="node-title" font-size="18">env.contract.json</text>
+  <text data-text-role="subtitle" data-full-text="声明必选变量与 base64 层级" data-text-max-width="256.0" x="196.0" y="344.0" text-anchor="middle" class="node-sub" font-size="12">声明必选变量与 base64 层级</text>
+  </g>
+  <g id="node-l3" data-graph-role="node" data-node-id="l3" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="56,396,336,476">
+  <rect x="56.0" y="396.0" width="280.0" height="80.0" rx="10.0" fill="#0f172a" stroke="#ff9500" stroke-width="1.8"/>
+  <text x="196.0" y="414.0" text-anchor="middle" class="node-type">安全环境装填</text>
+  <text data-text-role="title" data-full-text="feb hydrate 封装壳" data-text-max-width="256.0" x="196.0" y="442.0" text-anchor="middle" class="node-title" font-size="18">feb hydrate 封装壳</text>
+  <text data-text-role="subtitle" data-full-text="强钉扎集群 + 强制 -n kc()" data-text-max-width="256.0" x="196.0" y="464.0" text-anchor="middle" class="node-sub" font-size="12">强钉扎集群 + 强制 -n kc()</text>
+  </g>
+  <g id="node-l4" data-graph-role="node" data-node-id="l4" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="56,516,336,596">
+  <rect x="56.0" y="516.0" width="280.0" height="80.0" rx="10.0" fill="#0f172a" stroke="#22c55e" stroke-width="1.8"/>
+  <text x="196.0" y="534.0" text-anchor="middle" class="node-type">隔离测试沙箱</text>
+  <text data-text-role="title" data-full-text="feb clean-run 执行" data-text-max-width="256.0" x="196.0" y="562.0" text-anchor="middle" class="node-title" font-size="18">feb clean-run 执行</text>
+  <text data-text-role="subtitle" data-full-text="剥离 PG*/KUBECONFIG，设 GOWORK" data-text-max-width="256.0" x="196.0" y="584.0" text-anchor="middle" class="node-sub" font-size="12">剥离 PG*/KUBECONFIG，设 GOWORK</text>
+  </g>
+  <g id="node-c1" data-graph-role="node" data-node-id="c1" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="440,156,760,236">
+  <rect x="440.0" y="156.0" width="320.0" height="80.0" rx="10.0" fill="#451a03" stroke="#ff9500" stroke-width="1.8"/>
+  <text x="600.0" y="174.0" text-anchor="middle" class="node-type">授权中枢 · 定时限域</text>
+  <text data-text-role="title" data-full-text="Scoped JIT Lease 租约" data-text-max-width="296.0" x="600.0" y="202.0" text-anchor="middle" class="node-title" font-size="18">Scoped JIT Lease 租约</text>
+  <text data-text-role="subtitle" data-full-text="单次授权多 Agent 复用 + 哈希链" data-text-max-width="296.0" x="600.0" y="224.0" text-anchor="middle" class="node-sub" font-size="12">单次授权多 Agent 复用 + 哈希链</text>
+  </g>
+  <g id="node-c2" data-graph-role="node" data-node-id="c2" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="440,276,760,356">
+  <rect x="440.0" y="276.0" width="320.0" height="80.0" rx="10.0" fill="#082f49" stroke="#38bdf8" stroke-width="1.8"/>
+  <text x="600.0" y="294.0" text-anchor="middle" class="node-type">漂移门禁 · 1 秒预检</text>
+  <text data-text-role="title" data-full-text="Parity &amp; Pre-Flight" data-text-max-width="296.0" x="600.0" y="322.0" text-anchor="middle" class="node-title" font-size="18">Parity &amp; Pre-Flight</text>
+  <text data-text-role="subtitle" data-full-text="0600 权限 / 双层 b64 / 迁移偏置" data-text-max-width="296.0" x="600.0" y="344.0" text-anchor="middle" class="node-sub" font-size="12">0600 权限 / 双层 b64 / 迁移偏置</text>
+  </g>
+  <g id="node-c3" data-graph-role="node" data-node-id="c3" data-semantic-role="cylinder" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="440,396,760,476">
+  <ellipse cx="600.0" cy="406.0" rx="160.0" ry="10.0" fill="#1e1b4b" stroke="#818cf8" stroke-width="2.2"/>
+  <rect x="440.0" y="406.0" width="320.0" height="60.0" fill="#1e1b4b" stroke="#818cf8" stroke-width="2.2"/>
+  <ellipse cx="600.0" cy="466.0" rx="160.0" ry="10.0" fill="#1e1b4b" stroke="#818cf8" stroke-width="2.2"/>
+  <ellipse cx="600.0" cy="426.4" rx="160.0" ry="10.0" fill="none" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1.2"/>
+  <ellipse cx="600.0" cy="444.0" rx="160.0" ry="10.0" fill="none" stroke="#818cf8" stroke-opacity="0.25" stroke-width="1.2"/>
+  <text data-text-role="title" data-full-text="Env Ledger 与配方库" data-text-max-width="296.0" x="600.0" y="430.0" text-anchor="middle" class="node-title" font-size="18">Env Ledger 与配方库</text>
+  <text data-text-role="subtitle" data-full-text="固化 Cluster UID / CA / 排坑招法" data-text-max-width="296.0" x="600.0" y="454.0" text-anchor="middle" class="node-sub" font-size="12">固化 Cluster UID / CA / 排坑招法</text>
+  </g>
+  <g id="node-c4" data-graph-role="node" data-node-id="c4" data-semantic-role="hexagon" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="440,516,760,596">
+  <path d="M 462.0 516.0 L 738.0 516.0 L 760.0 556.0 L 738.0 596.0 L 462.0 596.0 L 440.0 556.0 Z" fill="#450a0a" stroke="#ef4444" stroke-width="2.0"/>
+  <text x="600.0" y="534.0" text-anchor="middle" class="node-type">防呆护栏 · 故障关闭</text>
+  <text data-text-role="title" data-full-text="Fail-Closed Guard" data-text-max-width="268.0" x="600.0" y="562.0" text-anchor="middle" class="node-title" font-size="18">Fail-Closed Guard</text>
+  <text data-text-role="subtitle" data-full-text="拦截裸 kubectl、跳 TLS 与误写" data-text-max-width="268.0" x="600.0" y="584.0" text-anchor="middle" class="node-sub" font-size="12">拦截裸 kubectl、跳 TLS 与误写</text>
+  </g>
+  <g id="node-r1" data-graph-role="node" data-node-id="r1" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="864,156,1144,236">
+  <rect x="864.0" y="156.0" width="280.0" height="80.0" rx="10.0" fill="#052e16" stroke="#22c55e" stroke-width="1.8"/>
+  <text x="1004.0" y="174.0" text-anchor="middle" class="node-type">目标集群 · 物理钉扎</text>
+  <text data-text-role="title" data-full-text="DEV / STAGING / PROD" data-text-max-width="256.0" x="1004.0" y="202.0" text-anchor="middle" class="node-title" font-size="18">DEV / STAGING / PROD</text>
+  <text data-text-role="subtitle" data-full-text="强制核验 API URL 与集群 UID" data-text-max-width="256.0" x="1004.0" y="224.0" text-anchor="middle" class="node-sub" font-size="12">强制核验 API URL 与集群 UID</text>
+  </g>
+  <g id="node-r2" data-graph-role="node" data-node-id="r2" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="864,276,1144,356">
+  <rect x="864.0" y="276.0" width="280.0" height="80.0" rx="10.0" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
+  <text x="1004.0" y="294.0" text-anchor="middle" class="node-type">证书指纹与编码核验</text>
+  <text data-text-role="title" data-full-text="CA SHA-256 &amp; b64" data-text-max-width="256.0" x="1004.0" y="322.0" text-anchor="middle" class="node-title" font-size="18">CA SHA-256 &amp; b64</text>
+  <text data-text-role="subtitle" data-full-text="防证书过期与双层 base64 错位" data-text-max-width="256.0" x="1004.0" y="344.0" text-anchor="middle" class="node-sub" font-size="12">防证书过期与双层 base64 错位</text>
+  </g>
+  <g id="node-r3" data-graph-role="node" data-node-id="r3" data-semantic-role="cylinder" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="864,396,1144,476">
+  <ellipse cx="1004.0" cy="406.0" rx="140.0" ry="10.0" fill="#0f172a" stroke="#a78bfa" stroke-width="2.2"/>
+  <rect x="864.0" y="406.0" width="280.0" height="60.0" fill="#0f172a" stroke="#a78bfa" stroke-width="2.2"/>
+  <ellipse cx="1004.0" cy="466.0" rx="140.0" ry="10.0" fill="#0f172a" stroke="#a78bfa" stroke-width="2.2"/>
+  <ellipse cx="1004.0" cy="426.4" rx="140.0" ry="10.0" fill="none" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1.2"/>
+  <ellipse cx="1004.0" cy="444.0" rx="140.0" ry="10.0" fill="none" stroke="#a78bfa" stroke-opacity="0.25" stroke-width="1.2"/>
+  <text data-text-role="title" data-full-text="DB Head &amp; 镜像 SHA" data-text-max-width="256.0" x="1004.0" y="430.0" text-anchor="middle" class="node-title" font-size="18">DB Head &amp; 镜像 SHA</text>
+  <text data-text-role="subtitle" data-full-text="对账数据库迁移与线上代码提交" data-text-max-width="256.0" x="1004.0" y="454.0" text-anchor="middle" class="node-sub" font-size="12">对账数据库迁移与线上代码提交</text>
+  </g>
+  <g id="node-r4" data-graph-role="node" data-node-id="r4" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="864,516,1144,596">
+  <rect x="864.0" y="516.0" width="280.0" height="80.0" rx="10.0" fill="#0f172a" stroke="#ff5226" stroke-width="1.8"/>
+  <text x="1004.0" y="534.0" text-anchor="middle" class="node-type">审计收据 · 零明文</text>
+  <text data-text-role="title" data-full-text="只追加哈希链存证" data-text-max-width="256.0" x="1004.0" y="562.0" text-anchor="middle" class="node-title" font-size="18">只追加哈希链存证</text>
+  <text data-text-role="subtitle" data-full-text="仅存 SOPS/op:// 引用 0 存明文" data-text-max-width="256.0" x="1004.0" y="584.0" text-anchor="middle" class="node-sub" font-size="12">仅存 SOPS/op:// 引用 0 存明文</text>
+  </g>
+  <g id="footer" data-graph-role="reserved" data-graph-bounds="40,672,383,688">
+  <text x="40.0" y="684.0" class="footnote">纯 Python 3.9+ 标准库 · 零明文密钥落盘 · Fail-Closed 集群与迁移校验</text>
+  </g>
+</svg>

@@ -23,7 +23,7 @@
 
 ---
 
-![Fireworks Env Bridge Architecture](assets/diagrams/bridge-architecture.svg)
+![Fireworks Env Bridge 架构图](assets/diagrams/bridge-architecture.zh.svg)
 
 ---
 
